@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/sachin-git01/Leetocde-java/tree/master/0258-add-digits) |
 | [0507-perfect-number](https://github.com/sachin-git01/Leetocde-java/tree/master/0507-perfect-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sachin-git01/Leetocde-java/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [3099-harshad-number](https://github.com/sachin-git01/Leetocde-java/tree/master/3099-harshad-number) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sachin-git01/Leetocde-java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Simulation
 |  |
